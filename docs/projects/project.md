@@ -7,10 +7,10 @@ sidebar_position: 100
 
 ## Current Contribute
 
-- [Awesome Pears](https://github.com/gasolin/awesome-pears): A list of curated pear related resources & projects (Creator, 2024~)
-- [keetlink](https://github.com/gasolin/keetlink): A modern, searchable directory for Keet groups and communities. Discover and join encrypted peer-to-peer chat rooms with a beautiful, responsive interface. (Creator, 2024~)
-- [barechat](https://github.com/gasolin/barechat): Anonymous chat anywhere with commandline or web interface (Creator, 2024~)
-- [todomd-cli](https://github.com/gasolin/todomd-cli): Command line tool for managing todomd format files. Inspired by todo.txt-cli (Creator, 2025~)
+- [BoBee.tw (保庇台灣)](https://bobee.tw): Senior-friendly, ad-free Taiwanese family lifestyle toolkit with daily Chinese Almanac, 2027 prayer & auspicious day calendars (`.ics` export), health/care, and anti-scam resources (Creator, 2026~)
+- [POStand (擺攤速)](https://bobee.tw/postand/): Offline-first, zero-login POS & bookkeeping app (Expo / React Native + SQLCipher + [Web Lite](https://bobee.tw/postand/app/)) built for market and night-market vendors (Creator, 2026~)
+- [todomd-cli](https://github.com/gasolin/todomd-cli): Command line tool for managing todomd format files. Inspired by todo.txt-cli (Creator, 2025~) [npm](https://www.npmjs.com/package/@gasolin/todomd-cli)
+- [barechat](https://github.com/gasolin/barechat): Anonymous P2P chat anywhere across CLI, web, desktop (Pear), and mobile (Expo + BareKit) (Creator, 2024~)
 
 ## Web 3
 
@@ -21,6 +21,9 @@ sidebar_position: 100
 
 ## Utility tool
 
+- [VERSION_MONITOR](https://github.com/gasolin/VERSION_MONITOR): Retro NES-styled web dashboard to track the latest npm package versions in one place (Creator, 2026) [Web](https://gasolin.github.io/VERSION_MONITOR)
+- [keetlink](https://github.com/gasolin/keetlink): A modern, searchable directory for Keet groups and communities. Discover and join encrypted peer-to-peer chat rooms with a beautiful, responsive interface. (Creator, 2024~2026) [Web](http://gasolin.idv.tw/keetlink/)
+- [Awesome Pears](https://github.com/gasolin/awesome-pears): A list of curated pear related resources & projects (Creator, 2024~2026)
 - [Saihubot](https://github.com/gasolin/saihubot): cross-platform (web + cli) client-side chatbot framework.(Creator, 2016~2019)
 - [Webbybot](https://github.com/gasolin/webbybot): chatterbot written in es6 (es2015), compatible with hubot (Creator, 2016)
 - [WebbyMouse](https://github.com/gasolin/webbymouse): Turn your mobile phone into Air Mouse and touchpad with full web technology. (Creator, 2015)
